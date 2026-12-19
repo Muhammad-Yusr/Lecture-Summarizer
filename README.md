@@ -1,4 +1,4 @@
-# Lecture Summarizer
+# Lecture Summarizer (High School Final Year Project)
 
 An AI tool that extracts key ideas from lecture transcripts using NLP.
 
